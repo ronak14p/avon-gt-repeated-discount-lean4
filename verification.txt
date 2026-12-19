@@ -1,0 +1,6 @@
+PASS exact Fraction checks
+machines=5928 inequalities=24288 policies=12960 tft=264 roots=18 power_tests=720
+first=1 first_overlap=4 components=4 infimum=36/67 overlap_cut=184/335
+b448c60ba52465bdaaee51c9961b2327118c2fdf0e0891980ad730666220a756 phase.tex
+6944f0de6cfee4a9fd6c982b2b3f6d60d0309e4110eb7c2026b1c962e8812723 windows.tex
+2fef407ccab45a849f17898e34a8fe74366294a712a388abce2ecf2482885e0c endpoints.tex
